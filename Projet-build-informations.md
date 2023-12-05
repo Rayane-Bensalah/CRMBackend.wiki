@@ -6,4 +6,4 @@
 
 Our project is a communication platform whose model is based on Slack.
 
-This repo (**[Rayane-Bensalah/CRMBackend](/)**) is the backend part of the platform based on an API developed with Spring Boot.
+This repo (**[Rayane-Bensalah/CRMBackend](Rayane-Bensalah/CRMBackend)**) is the backend part of the platform based on an API developed with Spring Boot.
