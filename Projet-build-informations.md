@@ -1,3 +1,3 @@
-<div align="center">
-### Project informations and 
+<div align="center"> 
+**Project informations and **
 </div>
