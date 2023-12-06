@@ -23,7 +23,7 @@ This repo (**[Rayane-Bensalah/CRMBackend](https://github.com/Rayane-Bensalah/CRM
 
 |                       Name | Description                                                                                 | Release                                                   |
 | -------------------------: | :------------------------------------------------------------------------------------------ | :-------------------------------------------------------- |
-| org.postgresql | PostgreSQL JDBC Driver Postgresql | 42.6.0 |
+| org.postgresql | PostgreSQL JDBC Driver Postgresql                                                                       | 42.6.0 |
 
 ### Lombok
 
