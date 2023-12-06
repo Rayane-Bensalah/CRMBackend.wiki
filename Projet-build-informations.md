@@ -25,6 +25,12 @@ This repo (**[Rayane-Bensalah/CRMBackend](https://github.com/Rayane-Bensalah/CRM
 | -------------------------: | :------------------------------------------------------------------------------------------ | :-------------------------------------------------------- |
 | org.postgresql | PostgreSQL JDBC Driver Postgresql                                                                       | 42.6.0 |
 
+### H2
+
+|                       Name | Description                                                                                 | Release                                                   |
+| -------------------------: | :------------------------------------------------------------------------------------------ | :-------------------------------------------------------- |
+| com.h2database | A fast SQL database that can run embedded or a server mode with support for transactions, encryption, full search, etc. Storage can be disk-based or in-memory.                                                                       | 2.2.224 |
+
 ### Lombok
 
 |                       Name | Description                                                                                 | Release                                                   |
