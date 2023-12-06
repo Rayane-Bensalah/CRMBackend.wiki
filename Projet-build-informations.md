@@ -23,16 +23,24 @@ This repo (**[Rayane-Bensalah/CRMBackend](https://github.com/Rayane-Bensalah/CRM
 
 |                       Name | Description                                                                                 | Release                                                   |
 | -------------------------: | :------------------------------------------------------------------------------------------ | :-------------------------------------------------------- |
-| org.postgresql | PostgreSQL JDBC Driver Postgresql                                                                       | 42.6.0 |
+| postgresql | PostgreSQL JDBC Driver Postgresql                                                                       | 42.6.0 |
 
 ### H2
 
 |                       Name | Description                                                                                 | Release                                                   |
 | -------------------------: | :------------------------------------------------------------------------------------------ | :-------------------------------------------------------- |
-| com.h2database | A fast SQL database that can run embedded or a server mode with support for transactions, encryption, full search, etc. Storage can be disk-based or in-memory.                                                                       | 2.2.224 |
+| h2 | A fast SQL database that can run embedded or a server mode with support for transactions, encryption, full search, etc. Storage can be disk-based or in-memory.                                                                       | 2.2.224 |
 
 ### Lombok
 
 |                       Name | Description                                                                                 | Release                                                   |
 | -------------------------: | :------------------------------------------------------------------------------------------ | :-------------------------------------------------------- |
-| org.projectlombok | Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString | 1.18.30 |
+| lombok | Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString | 1.18.30 |
+| lombok-mapstruct-binding | Binding for Lombok and Mapstruct, to allow them to cooperate | 0.2.0 |
+
+### Mapstruct
+
+|                       Name | Description                                                                                 | Release                                                   |
+| -------------------------: | :------------------------------------------------------------------------------------------ | :-------------------------------------------------------- |
+| mapstruct | An annotation processor for generating type-safe bean mappers | 1.5.5.Final |
+
