@@ -10,9 +10,11 @@ This repo (**[Rayane-Bensalah/CRMBackend](https://github.com/Rayane-Bensalah/CRM
 
 ## Depedencies
 
-### Framework / Core
+### Spring Boot Framework
 
 |                       Name | Description                                                                                 | Release                                                   |
 | -------------------------: | :------------------------------------------------------------------------------------------ | :-------------------------------------------------------- |
-|                | | |
-|                | | |
+| Spring Boot Starter Data JPA | Starter for using Spring Data JPA with Hibernate | 3.2.0 |
+| Spring Boot Starter Web | Starter for building web, including RESTful, applications using Spring MVC. Uses Tomcat as the default embedded container | 3.2.0 |
+| Spring Boot Starter Test | Starter for testing Spring Boot applications with libraries including JUnit Jupiter, Hamcrest and Mockito | 3.2.0 |
+| Spring Boot Maven Plugin | Spring Boot Maven Plugin | 3.2.0|
